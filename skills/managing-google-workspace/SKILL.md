@@ -320,3 +320,20 @@ Legacy OAuth 2.0 only -- disabled when OAuth 2.1 is enabled. In most cases, just
 ## Tips
 
 - **Check parameters**: The reference files document every parameter of every tool. In CLI mode, `workspace-cli list` shows which tools the running server exposes.
+
+## YouTube Studio
+
+Use the separate YouTube endpoint for this deployment. See [YouTube tools](references/youtube.md).
+
+| Task | Tools |
+| --- | --- |
+| Verify YouTube access and show the selected channel without exposing credentials. | `youtube_auth_status` |
+| Read the signed-in channel's profile, branding, statistics and uploads playlist. | `youtube_channel_overview` |
+| List recent uploads and metadata, preserving playlist order and pagination. | `youtube_list_videos` |
+| Read a video's metadata, statistics, privacy and content details. | `youtube_get_video` |
+| Update approved metadata on an owned video. Requires confirm=true; other writable fields are preserved. | `youtube_update_video` |
+| Upload approved JPEG/PNG thumbnail bytes (base64, at most 2 MB) to an owned video. | `youtube_upload_thumbnail` |
+| Read aggregate channel analytics for an inclusive YYYY-MM-DD date range. | `youtube_channel_analytics` |
+| Read daily analytics for a video belonging to the signed-in channel. | `youtube_video_analytics` |
+| Post an approved top-level comment on an owned video. Requires confirm=true. | `youtube_post_comment` |
+| Read top-level comment threads, with pagination. | `youtube_list_comments` |

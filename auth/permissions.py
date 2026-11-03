@@ -20,6 +20,9 @@ import logging
 from typing import Dict, FrozenSet, Iterable, List, Optional, Tuple
 
 from auth.scopes import (
+    YOUTUBE_READONLY_SCOPE,
+    YOUTUBE_WRITE_SCOPE,
+    YOUTUBE_ANALYTICS_SCOPE,
     GMAIL_READONLY_SCOPE,
     GMAIL_LABELS_SCOPE,
     GMAIL_MODIFY_SCOPE,
@@ -67,6 +70,10 @@ logger = logging.getLogger(__name__)
 # Each entry is (level_name, [additional_scopes_at_this_level]).
 # Scopes are CUMULATIVE: level N includes all scopes from levels 0..N.
 SERVICE_PERMISSION_LEVELS: Dict[str, List[Tuple[str, List[str]]]] = {
+    "youtube": [
+        ("readonly", [YOUTUBE_READONLY_SCOPE, YOUTUBE_ANALYTICS_SCOPE]),
+        ("full", [YOUTUBE_WRITE_SCOPE]),
+    ],
     "gmail": [
         ("readonly", [GMAIL_READONLY_SCOPE]),
         ("organize", [GMAIL_LABELS_SCOPE, GMAIL_MODIFY_SCOPE]),

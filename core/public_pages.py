@@ -23,6 +23,16 @@ DEFAULT_BRAND_NAME = "Google Workspace MCP"
 POLICY_LAST_UPDATED = date(2026, 9, 30)
 
 _SCOPE_PURPOSES = [
+    (
+        "YouTube",
+        "youtube",
+        "Read channel data and update approved video metadata, thumbnails and comments.",
+    ),
+    (
+        "YouTube Analytics",
+        "yt-analytics",
+        "Read private channel and video performance reports.",
+    ),
     ("Gmail", "gmail", "Search, read, label, draft, and send email when you ask."),
     ("Google Drive", "drive", "Search, read, create, and update files when you ask."),
     ("Google Docs", "documents", "Read and edit documents when you ask."),

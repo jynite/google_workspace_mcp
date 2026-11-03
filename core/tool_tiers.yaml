@@ -178,3 +178,18 @@ appscript:
     - get_script_activity
     - manage_script_trigger
   complete: []
+
+youtube:
+  core:
+    - youtube_auth_status
+    - youtube_channel_overview
+    - youtube_list_videos
+    - youtube_get_video
+    - youtube_channel_analytics
+    - youtube_video_analytics
+    - youtube_list_comments
+  extended:
+    - youtube_update_video
+    - youtube_upload_thumbnail
+    - youtube_post_comment
+  complete: []

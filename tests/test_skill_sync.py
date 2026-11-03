@@ -23,6 +23,7 @@ import gsearch.search_tools  # noqa: F401
 import gsheets.sheets_tools  # noqa: F401
 import gslides.slides_tools  # noqa: F401
 import gtasks.tasks_tools  # noqa: F401
+import gyoutube.youtube_tools  # noqa: F401
 from core.server import server
 from core.tool_tier_loader import get_tools_for_tier
 
